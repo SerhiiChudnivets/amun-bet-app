@@ -1,7 +1,7 @@
 {
   "name": "amun-bet.app",
   "site_name": "Amunbet Casino UK – 450% up to £2,700 + 450 Free Spins",
-  "html_head": "<meta name=\"google-site-verification\" content=\"GmtuCcHlE2qbCpYNJWkIHNYSNNfUFMAyESwSHq1EDf4\" />\n<link rel=\"canonical\" href=\"https://amun-bet.app/\">\n<link rel=\"alternate\" href=\"https://amun-bet.app/\" hreflang=\"en-GB\">\n<meta property=\"og:locale\" content=\"en_GB\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Amunbet Casino UK – 450% up to £2,700 + 450 Free Spins\">\n<meta property=\"og:description\" content=\"Amunbet Casino UK: 450% welcome package up to £2,700 + 450 FS, weekly reloads, 30% live casino cashback, VIP from Anubis to Amun-Ra and GBP payments.\">\n<meta property=\"og:url\" content=\"https://amun-bet.app/\">\n<meta property=\"og:site_name\" content=\"Amunbet Casino\">\n<meta property=\"og:image\" content=\"https://amun-bet.app/uploads/amunbet-casino-baner_N-N-N-N-N-_N-N-N-N-N-_N-N-N-N-N.webp\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Amunbet Casino UK – 450% up to £2,700 + 450 Free Spins\">\n<meta name=\"twitter:description\" content=\"Amunbet Casino UK: 450% welcome package up to £2,700 + 450 FS, weekly reloads, 30% live casino cashback, VIP from Anubis to Amun-Ra and GBP payments.\">\n<meta name=\"twitter:image\" content=\"https://amun-bet.app/uploads/amunbet-casino-baner_N-N-N-N-N-_N-N-N-N-N-_N-N-N-N-N.webp\">",
+  "html_head": "<meta name=\"google-site-verification\" content=\"GmtuCcHlE2qbCpYNJWkIHNYSNNfUFMAyESwSHq1EDf4\" />\n<link rel=\"canonical\" href=\"https://amun-bet.app/\">\n<meta property=\"og:locale\" content=\"en_GB\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Amunbet Casino UK – 450% up to £2,700 + 450 Free Spins\">\n<meta property=\"og:description\" content=\"Amunbet Casino UK: 450% welcome package up to £2,700 + 450 FS, weekly reloads, 30% live casino cashback, VIP from Anubis to Amun-Ra and GBP payments.\">\n<meta property=\"og:url\" content=\"https://amun-bet.app/\">\n<meta property=\"og:site_name\" content=\"Amunbet Casino\">\n<meta property=\"og:image\" content=\"https://amun-bet.app/uploads/amunbet-casino-baner_N-N-N-N-N-_N-N-N-N-N-_N-N-N-N-N.webp\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Amunbet Casino UK – 450% up to £2,700 + 450 Free Spins\">\n<meta name=\"twitter:description\" content=\"Amunbet Casino UK: 450% welcome package up to £2,700 + 450 FS, weekly reloads, 30% live casino cashback, VIP from Anubis to Amun-Ra and GBP payments.\">\n<meta name=\"twitter:image\" content=\"https://amun-bet.app/uploads/amunbet-casino-baner_N-N-N-N-N-_N-N-N-N-N-_N-N-N-N-N.webp\">",
   "template": "tupchiy",
   "language_code": "en-GB",
   "allow_indexing": true,
@@ -245,8 +245,8 @@
     }
   ],
   "url": "amun-bet.app",
-  "_generated_at": "2026-11-25T16:16:52.786Z",
+  "_generated_at": "2026-12-01T11:22:16.687Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-25T16:16:53.434Z",
-  "_deploy_trigger": "382k7x"
+  "_last_deploy": "2026-12-01T11:22:17.476Z",
+  "_deploy_trigger": "9910c"
 }
